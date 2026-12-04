@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Asfandiyark007
 - 👀 I’m interested in Coding, Reverse Engineering, Electronics 
-- 🌱 I’m currently learning coding
+- 🌱 I’m always learning something. 
 - ⚡ Fun fact: I am an Electrical Engineer with love for coding
 
 <!---
